@@ -1,0 +1,11 @@
+name: PR Trigger Test
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "PR trigger workflow ran successfully"
